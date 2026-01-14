@@ -1,0 +1,12 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "env": {
+    "VITE_ENABLE_ANALYTICS": "true"
+  },
+  "functions": {
+    "main.py": {
+      "runtime": "python3.9"
+    }
+  }
+}
